@@ -8,7 +8,7 @@
 **Runs in CI via:** `.github/workflows/magic-code-signin-e2e.yml` (nightly + `workflow_dispatch`).
 **Latest result:** ✅ passed
 **Tests:** 2 passed · 0 failed · 0 skipped (of 2).
-**Generated:** 2026-11-26T06:46:22.327Z — by the Playwright reporter (e2e/lib/e2e-results-reporter.mjs).
+**Generated:** 2026-11-29T06:43:35.504Z — by the Playwright reporter (e2e/lib/e2e-results-reporter.mjs).
 
 ## Scenario
 
@@ -31,8 +31,8 @@ Drives the `magic-code-signin` recipe's loopback relying party against the stagi
 
 | Test | Result | Duration |
 |------|--------|----------|
-| full journey: enable magic-code → request a code → type it → /protected | ✅ passed | 30.6s |
-| error path: a wrong code is rejected at the magic-code challenge | ✅ passed | 3.6s |
+| full journey: enable magic-code → request a code → type it → /protected | ✅ passed | 28.6s |
+| error path: a wrong code is rejected at the magic-code challenge | ✅ passed | 3.3s |
 
 ## Environment
 
@@ -44,6 +44,6 @@ Drives the `magic-code-signin` recipe's loopback relying party against the stagi
 
 ## Links
 
-- [CI run](https://github.com/thoryn-io/thoryn-examples/actions/runs/45770310198)
+- [CI run](https://github.com/thoryn-io/thoryn-examples/actions/runs/46234652254)
 - [Playwright HTML report (CI artifact)](the `magic-code-signin-e2e-playwright-report` artifact on the CI run)
 

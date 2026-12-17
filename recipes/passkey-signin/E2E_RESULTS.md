@@ -8,7 +8,7 @@
 **Runs in CI via:** `.github/workflows/passkey-signin-e2e.yml` (nightly + `workflow_dispatch`).
 **Latest result:** ❌ failed
 **Tests:** 0 passed · 2 failed · 0 skipped (of 2).
-**Generated:** 2026-12-16T06:22:24.047Z — by the Playwright reporter (e2e/lib/e2e-results-reporter.mjs).
+**Generated:** 2026-12-17T06:22:56.988Z — by the Playwright reporter (e2e/lib/e2e-results-reporter.mjs).
 
 ## Scenario
 
@@ -31,8 +31,8 @@ Drives the `passkey-signin` recipe's loopback relying party against the staging 
 
 | Test | Result | Duration |
 |------|--------|----------|
-| full journey: password sign-in → enrol passkey → enforce → re-sign-in is passkey-challenged → /protected | ❌ failed | 33.0s |
-| error path: an assertion from an EMPTY authenticator is rejected at the passkey challenge | ❌ failed | 32.9s |
+| full journey: password sign-in → enrol passkey → enforce → re-sign-in is passkey-challenged → /protected | ❌ failed | 32.7s |
+| error path: an assertion from an EMPTY authenticator is rejected at the passkey challenge | ❌ failed | 32.8s |
 
 ## Diagnostics
 
@@ -61,6 +61,6 @@ Expected pattern: [32m/\/mfa\/passkey\/challenge/[39m
 
 ## Links
 
-- [CI run](https://github.com/thoryn-io/thoryn-examples/actions/runs/49733929391)
+- [CI run](https://github.com/thoryn-io/thoryn-examples/actions/runs/49991137378)
 - [Playwright HTML report (CI artifact)](the `passkey-signin-e2e-playwright-report` artifact on the CI run)
 

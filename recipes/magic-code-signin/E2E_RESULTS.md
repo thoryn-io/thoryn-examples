@@ -6,9 +6,9 @@
 
 **E2E coverage:** yes — colocated at [`e2e/`](./e2e/).
 **Runs in CI via:** `.github/workflows/magic-code-signin-e2e.yml` (nightly + `workflow_dispatch`).
-**Latest result:** ❌ failed
-**Tests:** 1 passed · 1 failed · 0 skipped (of 2).
-**Generated:** 2026-12-17T06:44:50.203Z — by the Playwright reporter (e2e/lib/e2e-results-reporter.mjs).
+**Latest result:** ✅ passed
+**Tests:** 2 passed · 0 failed · 0 skipped (of 2).
+**Generated:** 2026-12-18T06:43:59.114Z — by the Playwright reporter (e2e/lib/e2e-results-reporter.mjs).
 
 ## Scenario
 
@@ -21,9 +21,9 @@ Drives the `magic-code-signin` recipe's loopback relying party against the stagi
 | # | Step | Result |
 |---|------|--------|
 | 1 | Enable magic-code for the sandbox (thoryn login-methods set --method magic_code) | ✅ passed |
-| 2 | On the hosted login, request a 6-digit code (email me a code) | ❌ failed |
-| 3 | Capture the code from the sandbox test-inbox (channel magic_code) | ⏭️ skipped |
-| 4 | Type the captured code → passwordless sign-in reaches the RP protected page | ⏭️ skipped |
+| 2 | On the hosted login, request a 6-digit code (email me a code) | ✅ passed |
+| 3 | Capture the code from the sandbox test-inbox (channel magic_code) | ✅ passed |
+| 4 | Type the captured code → passwordless sign-in reaches the RP protected page | ✅ passed |
 
 **Error path also covered:** A wrong 6-digit code is rejected at the hosted magic-code challenge
 
@@ -31,15 +31,8 @@ Drives the `magic-code-signin` recipe's loopback relying party against the stagi
 
 | Test | Result | Duration |
 |------|--------|----------|
-| full journey: enable magic-code → request a code → type it → /protected | ⏱️ timed out | 180.0s |
-| error path: a wrong code is rejected at the magic-code challenge | ✅ passed | 3.5s |
-
-## Diagnostics
-
-```
-[full journey: enable magic-code → request a code → type it → /protected] [31mTest timeout of 180000ms exceeded.[39m
-[full journey: enable magic-code → request a code → type it → /protected] Error: browserContext.close: Target page, context or browser has been closed
-```
+| full journey: enable magic-code → request a code → type it → /protected | ✅ passed | 22.2s |
+| error path: a wrong code is rejected at the magic-code challenge | ✅ passed | 3.7s |
 
 ## Environment
 
@@ -51,6 +44,6 @@ Drives the `magic-code-signin` recipe's loopback relying party against the stagi
 
 ## Links
 
-- [CI run](https://github.com/thoryn-io/thoryn-examples/actions/runs/49994011431)
+- [CI run](https://github.com/thoryn-io/thoryn-examples/actions/runs/50242086530)
 - [Playwright HTML report (CI artifact)](the `magic-code-signin-e2e-playwright-report` artifact on the CI run)
 

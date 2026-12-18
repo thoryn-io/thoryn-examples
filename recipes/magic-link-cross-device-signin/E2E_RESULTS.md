@@ -8,7 +8,7 @@
 **Runs in CI via:** `.github/workflows/magic-link-cross-device-e2e.yml` (nightly + `workflow_dispatch`).
 **Latest result:** ✅ passed
 **Tests:** 2 passed · 0 failed · 0 skipped (of 2).
-**Generated:** 2026-12-17T06:35:37.260Z — by the Playwright reporter (e2e/lib/e2e-results-reporter.mjs).
+**Generated:** 2026-12-18T06:35:49.194Z — by the Playwright reporter (e2e/lib/e2e-results-reporter.mjs).
 
 ## Scenario
 
@@ -31,8 +31,8 @@ Drives the `magic-link-cross-device-signin` recipe's loopback relying party agai
 
 | Test | Result | Duration |
 |------|--------|----------|
-| full journey: A requests → B shows a continuation code → redeem on A → /protected | ✅ passed | 14.2s |
-| error path: a wrong continuation code is rejected on the initiating device | ✅ passed | 10.0s |
+| full journey: A requests → B shows a continuation code → redeem on A → /protected | ✅ passed | 15.0s |
+| error path: a wrong continuation code is rejected on the initiating device | ✅ passed | 9.9s |
 
 ## Environment
 
@@ -44,6 +44,6 @@ Drives the `magic-link-cross-device-signin` recipe's loopback relying party agai
 
 ## Links
 
-- [CI run](https://github.com/thoryn-io/thoryn-examples/actions/runs/49993059977)
+- [CI run](https://github.com/thoryn-io/thoryn-examples/actions/runs/50241037164)
 - [Playwright HTML report (CI artifact)](the `magic-link-cross-device-e2e-playwright-report` artifact on the CI run)
 

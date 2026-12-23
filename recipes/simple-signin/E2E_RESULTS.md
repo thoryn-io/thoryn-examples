@@ -7,8 +7,8 @@
 **E2E coverage:** yes — colocated at [`e2e/`](./e2e/).
 **Runs in CI via:** `.github/workflows/example-e2e.yml` (nightly + `workflow_dispatch`).
 **Latest result:** ❌ failed
-**Tests:** 2 passed · 5 failed · 0 skipped (of 7).
-**Generated:** 2026-12-22T04:59:21.506Z — by the Playwright reporter (e2e/lib/e2e-results-reporter.mjs).
+**Tests:** 1 passed · 6 failed · 0 skipped (of 7).
+**Generated:** 2026-12-23T05:01:58.626Z — by the Playwright reporter (e2e/lib/e2e-results-reporter.mjs).
 
 ## Scenario
 
@@ -22,13 +22,13 @@ Drives the `simple-signin` recipe's real loopback relying party against the stag
 |---|------|--------|
 | 1 | RP → “Sign in with Thoryn” → the tenant hosted login renders via the sandbox issuer | ✅ passed |
 | 2 | Follow the self-service sign-up path and register a brand-new end user | ✅ passed |
-| 3 | Capture the REAL verification email from the sandbox test-inbox | ✅ passed |
-| 4 | Follow the captured verify-email link → “Your email is verified” | ✅ passed |
-| 5 | Return to the RP, sign in with the verified creds → land on /protected | ✅ passed |
-| 6 | Forgot password: on the hosted login, follow “Forgot your password?” → request a reset | ✅ passed |
-| 7 | Capture the REAL password-reset email from the sandbox test-inbox | ✅ passed |
-| 8 | Follow the captured reset link → set a NEW password → “password updated” | ✅ passed |
-| 9 | Sign in with the NEW password → land back on /protected | ✅ passed |
+| 3 | Capture the REAL verification email from the sandbox test-inbox | ❌ failed |
+| 4 | Follow the captured verify-email link → “Your email is verified” | ⏭️ skipped |
+| 5 | Return to the RP, sign in with the verified creds → land on /protected | ⏭️ skipped |
+| 6 | Forgot password: on the hosted login, follow “Forgot your password?” → request a reset | ⏭️ skipped |
+| 7 | Capture the REAL password-reset email from the sandbox test-inbox | ⏭️ skipped |
+| 8 | Follow the captured reset link → set a NEW password → “password updated” | ⏭️ skipped |
+| 9 | Sign in with the NEW password → land back on /protected | ⏭️ skipped |
 | 10 | Register + verify a fresh end user to lock | ❌ failed |
 
 **Error path also covered:** A garbage verify-email token shows the neutral “this link is invalid” screen
@@ -37,17 +37,22 @@ Drives the `simple-signin` recipe's real loopback relying party against the stag
 
 | Test | Result | Duration |
 |------|--------|----------|
-| full Path-B journey signs a verified user in to the RP's protected page | ✅ passed | 29.3s |
-| account unlock: five wrong passwords lock the account, then the emailed unlock link restores sign-in (SSO-1905) | ❌ failed | 92.6s |
-| sign-out: RP-Initiated Logout round-trips a loopback RP back to its post_logout_redirect_uri (OIDC RP-Initiated Logout 1.0 + RFC 8252, SSO-3080) | ❌ failed | 92.5s |
-| negative security: a wrong password and an unknown email show the SAME neutral error (no user enumeration, SSO-1895) | ❌ failed | 92.6s |
-| negative security: a suspended account shows the distinct suspended notice, not the generic error (SSO-3081) | ❌ failed | 92.5s |
-| session management: an app can sign out another device via the CIAM session API (SSO-888/SSO-3083) | ❌ failed | 92.6s |
+| full Path-B journey signs a verified user in to the RP's protected page | ❌ failed | 93.0s |
+| account unlock: five wrong passwords lock the account, then the emailed unlock link restores sign-in (SSO-1905) | ❌ failed | 93.0s |
+| sign-out: RP-Initiated Logout round-trips a loopback RP back to its post_logout_redirect_uri (OIDC RP-Initiated Logout 1.0 + RFC 8252, SSO-3080) | ❌ failed | 93.0s |
+| negative security: a wrong password and an unknown email show the SAME neutral error (no user enumeration, SSO-1895) | ❌ failed | 91.5s |
+| negative security: a suspended account shows the distinct suspended notice, not the generic error (SSO-3081) | ❌ failed | 92.4s |
+| session management: an app can sign out another device via the CIAM session API (SSO-888/SSO-3083) | ❌ failed | 90.4s |
 | error path: a garbage verify-email token shows the neutral invalid screen | ✅ passed | 0.6s |
 
 ## Diagnostics
 
 ```
+[full Path-B journey signs a verified user in to the RP's protected page] Error: verification email to example-signin-1798001104178-783919@thoryn.test captured from the test-inbox of sandbox ci-simple-signin
+
+[2mexpect([22m[31mreceived[39m[2m).[22mnot[2m.[22mtoBeNull[2m()[22m
+
+Received: [31mnull[39m
 [account unlock: five wrong passwords lock the account, then the emailed unlock link restores sign-in (SSO-1905)] Error: [2mexpect([22m[31mreceived[39m[2m).[22mnot[2m.[22mtoBeNull[2m()[22m
 
 Received: [31mnull[39m
@@ -90,6 +95,6 @@ Call Log:
 
 ## Links
 
-- [CI run](https://github.com/thoryn-io/thoryn-examples/actions/runs/50974314954)
+- [CI run](https://github.com/thoryn-io/thoryn-examples/actions/runs/51249350391)
 - [Playwright HTML report (CI artifact)](the `example-e2e-playwright-report` artifact on the CI run)
 

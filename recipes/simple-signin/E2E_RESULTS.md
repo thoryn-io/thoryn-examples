@@ -8,7 +8,7 @@
 **Runs in CI via:** `.github/workflows/example-e2e.yml` (nightly + `workflow_dispatch`).
 **Latest result:** ❌ failed
 **Tests:** 1 passed · 6 failed · 0 skipped (of 7).
-**Generated:** 2026-12-24T05:01:54.812Z — by the Playwright reporter (e2e/lib/e2e-results-reporter.mjs).
+**Generated:** 2026-12-25T05:01:37.763Z — by the Playwright reporter (e2e/lib/e2e-results-reporter.mjs).
 
 ## Scenario
 
@@ -37,18 +37,18 @@ Drives the `simple-signin` recipe's real loopback relying party against the stag
 
 | Test | Result | Duration |
 |------|--------|----------|
-| full Path-B journey signs a verified user in to the RP's protected page | ❌ failed | 92.8s |
+| full Path-B journey signs a verified user in to the RP's protected page | ❌ failed | 92.6s |
 | account unlock: five wrong passwords lock the account, then the emailed unlock link restores sign-in (SSO-1905) | ❌ failed | 92.5s |
-| sign-out: RP-Initiated Logout round-trips a loopback RP back to its post_logout_redirect_uri (OIDC RP-Initiated Logout 1.0 + RFC 8252, SSO-3080) | ❌ failed | 92.6s |
-| negative security: a wrong password and an unknown email show the SAME neutral error (no user enumeration, SSO-1895) | ❌ failed | 92.6s |
-| negative security: a suspended account shows the distinct suspended notice, not the generic error (SSO-3081) | ❌ failed | 92.7s |
+| sign-out: RP-Initiated Logout round-trips a loopback RP back to its post_logout_redirect_uri (OIDC RP-Initiated Logout 1.0 + RFC 8252, SSO-3080) | ❌ failed | 92.9s |
+| negative security: a wrong password and an unknown email show the SAME neutral error (no user enumeration, SSO-1895) | ❌ failed | 92.5s |
+| negative security: a suspended account shows the distinct suspended notice, not the generic error (SSO-3081) | ❌ failed | 92.5s |
 | session management: an app can sign out another device via the CIAM session API (SSO-888/SSO-3083) | ❌ failed | 92.7s |
 | error path: a garbage verify-email token shows the neutral invalid screen | ✅ passed | 0.6s |
 
 ## Diagnostics
 
 ```
-[full Path-B journey signs a verified user in to the RP's protected page] Error: verification email to example-signin-1798087493694-239198@thoryn.test captured from the test-inbox of sandbox ci-simple-signin
+[full Path-B journey signs a verified user in to the RP's protected page] Error: verification email to example-signin-1798173878226-20743@thoryn.test captured from the test-inbox of sandbox ci-simple-signin
 
 [2mexpect([22m[31mreceived[39m[2m).[22mnot[2m.[22mtoBeNull[2m()[22m
 
@@ -95,6 +95,6 @@ Call Log:
 
 ## Links
 
-- [CI run](https://github.com/thoryn-io/thoryn-examples/actions/runs/51511289613)
+- [CI run](https://github.com/thoryn-io/thoryn-examples/actions/runs/51726272783)
 - [Playwright HTML report (CI artifact)](the `example-e2e-playwright-report` artifact on the CI run)
 
